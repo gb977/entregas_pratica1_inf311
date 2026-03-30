@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity">
+
+    <Button
+        android:id="@+id/but_mult"
+        android:layout_width="58dp"
+        android:layout_height="53dp"
+        android:text="*"
+        android:layout_toRightOf="@id/but_sub"
+        android:layout_marginTop="250dp"
+        tools:layout_editor_absoluteX="100p"
+
+        android:layout_marginLeft="5dp"
+        tools:layout_editor_absoluteY="4dp" />
+
+    <Button
+        android:id="@+id/but_div"
+        android:layout_width="58dp"
+        android:layout_height="53dp"
+        android:text="/"
+        android:layout_marginRight="25dp"
+        android:layout_toRightOf="@id/but_mult"
+        android:layout_marginLeft="5dp"
+        android:layout_marginTop="250dp"
+        tools:layout_editor_absoluteX="337dp"
+        tools:layout_editor_absoluteY="408dp" />
+
+    <Button
+        android:id="@+id/but_sub"
+        android:layout_width="58dp"
+        android:layout_height="53dp"
+        android:text="-"
+        android:layout_toRightOf="@id/but_soma"
+        android:layout_marginLeft="5dp"
+        android:layout_marginTop="250dp"
+        tools:layout_editor_absoluteX="97dp"
+        tools:layout_editor_absoluteY="408dp" />
+
+    <Button
+        android:id="@+id/but_soma"
+        android:layout_width="58dp"
+        android:layout_height="53dp"
+        android:layout_marginTop="250dp"
+        android:text="+"
+        android:layout_marginLeft="10dp"
+        tools:layout_editor_absoluteX="16dp"
+        tools:layout_editor_absoluteY="408dp" />
+
+    <EditText
+        android:id="@+id/text_num1"
+        android:layout_width="200dp"
+        android:hint="Digite o 1º valor"
+        android:layout_height="50dp"
+        android:layout_marginTop="100dp"
+        android:inputType="numberDecimal|numberSigned"
+        android:layout_marginLeft="10dp" />
+
+    <EditText
+        android:id="@+id/text_num2"
+        android:layout_width="200dp"
+        android:hint="Digite o 2º valor"
+        android:layout_height="50dp"
+        android:layout_below="@id/text_num1"
+        android:inputType="numberDecimal|numberSigned"
+        android:layout_marginTop="10dp"
+        android:layout_marginLeft="10dp" />
+
+    <TextView
+        android:id="@+id/text_result"
+        android:layout_width="120dp"
+        android:layout_height="40dp"
+        android:layout_marginTop="400dp"
+        android:layout_marginLeft="10dp"
+        android:text="O resultado é: " />
+
+
+</RelativeLayout>
